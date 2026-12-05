@@ -1,24 +1,8 @@
 {
-  "updated": "2026-12-04T20:54:12.322286+00:00",
-  "date": "2026-12-04",
+  "updated": "2026-12-05T20:33:17.809051+00:00",
+  "date": "2026-12-05",
   "window": "Temporada regular actual (partidos recuperados de ESPN)",
   "matchups": {
-    "ATL": [
-      "PHI",
-      1
-    ],
-    "PHI": [
-      "ATL",
-      0
-    ],
-    "DAL": [
-      "SAS",
-      1
-    ],
-    "SAS": [
-      "DAL",
-      0
-    ],
     "DET": [
       "BOS",
       1
@@ -126,37 +110,25 @@
     "TBD": [
       "TBD",
       1
+    ],
+    "PHI": [
+      "ORL",
+      1
+    ],
+    "ATL": [
+      "POR",
+      0
+    ],
+    "SAS": [
+      "LAC",
+      1
+    ],
+    "DAL": [
+      "MIL",
+      1
     ]
   },
   "games": {
-    "ATL": {
-      "opponent": "PHI",
-      "home": 1,
-      "start": "2026-12-05T00:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909450"
-    },
-    "PHI": {
-      "opponent": "ATL",
-      "home": 0,
-      "start": "2026-12-05T00:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909450"
-    },
-    "DAL": {
-      "opponent": "SAS",
-      "home": 1,
-      "start": "2026-12-05T02:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909451"
-    },
-    "SAS": {
-      "opponent": "DAL",
-      "home": 0,
-      "start": "2026-12-05T02:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909451"
-    },
     "DET": {
       "opponent": "BOS",
       "home": 1,
@@ -345,6 +317,34 @@
       "start": "2026-12-08T05:00:00+00:00",
       "status": "scheduled",
       "event_id": "401937079"
+    },
+    "PHI": {
+      "opponent": "ORL",
+      "home": 1,
+      "start": "2026-12-13T00:30:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910092"
+    },
+    "ATL": {
+      "opponent": "POR",
+      "home": 0,
+      "start": "2026-12-13T03:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910097"
+    },
+    "SAS": {
+      "opponent": "LAC",
+      "home": 1,
+      "start": "2026-12-14T00:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910102"
+    },
+    "DAL": {
+      "opponent": "MIL",
+      "home": 1,
+      "start": "2026-12-15T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910109"
     }
   },
   "players": [
@@ -572,21 +572,21 @@
       "id": "1966",
       "name": "LeBron James",
       "team": "PHI",
-      "games": 17,
-      "minutes": 32.59,
-      "pts": 17.53,
-      "reb": 6.94,
-      "ast": 6.82
+      "games": 18,
+      "minutes": 32.78,
+      "pts": 18.11,
+      "reb": 6.78,
+      "ast": 6.67
     },
     {
       "id": "3059318",
       "name": "Joel Embiid",
       "team": "PHI",
-      "games": 16,
-      "minutes": 31.94,
-      "pts": 19.62,
-      "reb": 9.19,
-      "ast": 4.38
+      "games": 17,
+      "minutes": 32.12,
+      "pts": 19.88,
+      "reb": 9.06,
+      "ast": 4.65
     },
     {
       "id": "3917376",
@@ -602,61 +602,61 @@
       "id": "4431678",
       "name": "Tyrese Maxey",
       "team": "PHI",
-      "games": 22,
-      "minutes": 35.27,
-      "pts": 25.14,
-      "reb": 3.41,
-      "ast": 5.73
+      "games": 23,
+      "minutes": 35.48,
+      "pts": 24.7,
+      "reb": 3.43,
+      "ast": 5.65
     },
     {
       "id": "5124612",
       "name": "VJ Edgecombe",
       "team": "PHI",
-      "games": 22,
-      "minutes": 34.0,
-      "pts": 14.09,
+      "games": 23,
+      "minutes": 34.09,
+      "pts": 14.13,
       "reb": 6.0,
-      "ast": 4.55
+      "ast": 4.61
     },
     {
       "id": "4432446",
       "name": "Jabari Walker",
       "team": "PHI",
-      "games": 19,
-      "minutes": 15.68,
-      "pts": 6.53,
-      "reb": 4.63,
-      "ast": 0.95
+      "games": 20,
+      "minutes": 15.5,
+      "pts": 6.4,
+      "reb": 4.6,
+      "ast": 0.9
     },
     {
       "id": "5105637",
       "name": "Adem Bona",
       "team": "PHI",
-      "games": 15,
-      "minutes": 14.93,
-      "pts": 3.0,
-      "reb": 4.8,
-      "ast": 0.8
+      "games": 16,
+      "minutes": 14.81,
+      "pts": 2.81,
+      "reb": 4.62,
+      "ast": 0.75
     },
     {
       "id": "2581018",
       "name": "Kentavious Caldwell-Pope",
       "team": "PHI",
-      "games": 23,
+      "games": 24,
       "minutes": 23.96,
-      "pts": 6.3,
-      "reb": 2.74,
-      "ast": 1.61
+      "pts": 6.21,
+      "reb": 2.62,
+      "ast": 1.54
     },
     {
       "id": "4351851",
       "name": "Anfernee Simons",
       "team": "PHI",
-      "games": 23,
-      "minutes": 22.0,
-      "pts": 10.43,
-      "reb": 1.61,
-      "ast": 1.17
+      "games": 24,
+      "minutes": 21.92,
+      "pts": 10.0,
+      "reb": 1.54,
+      "ast": 1.21
     },
     {
       "id": "3934719",
@@ -892,51 +892,51 @@
       "id": "5104157",
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "games": 21,
-      "minutes": 31.0,
-      "pts": 31.0,
-      "reb": 12.48,
-      "ast": 3.19
+      "games": 22,
+      "minutes": 31.23,
+      "pts": 31.41,
+      "reb": 12.18,
+      "ast": 3.14
     },
     {
       "id": "4066259",
       "name": "De'Aaron Fox",
       "team": "SAS",
-      "games": 20,
-      "minutes": 29.35,
-      "pts": 12.4,
-      "reb": 3.75,
-      "ast": 5.35
+      "games": 21,
+      "minutes": 29.57,
+      "pts": 12.71,
+      "reb": 4.05,
+      "ast": 5.71
     },
     {
       "id": "4395630",
       "name": "Devin Vassell",
       "team": "SAS",
-      "games": 21,
-      "minutes": 30.9,
-      "pts": 11.9,
-      "reb": 3.9,
-      "ast": 3.1
+      "games": 22,
+      "minutes": 30.95,
+      "pts": 11.68,
+      "reb": 3.82,
+      "ast": 3.05
     },
     {
       "id": "4845367",
       "name": "Stephon Castle",
       "team": "SAS",
-      "games": 22,
-      "minutes": 30.68,
-      "pts": 17.64,
-      "reb": 5.45,
-      "ast": 6.64
+      "games": 23,
+      "minutes": 30.83,
+      "pts": 17.48,
+      "reb": 5.61,
+      "ast": 6.52
     },
     {
       "id": "5037871",
       "name": "Dylan Harper",
       "team": "SAS",
-      "games": 18,
-      "minutes": 30.89,
-      "pts": 19.0,
-      "reb": 5.22,
-      "ast": 4.5
+      "games": 19,
+      "minutes": 31.16,
+      "pts": 19.63,
+      "reb": 5.11,
+      "ast": 4.47
     },
     {
       "id": "6578",
@@ -952,21 +952,21 @@
       "id": "4395723",
       "name": "Keldon Johnson",
       "team": "SAS",
-      "games": 23,
-      "minutes": 23.7,
-      "pts": 8.43,
-      "reb": 5.3,
-      "ast": 2.3
+      "games": 24,
+      "minutes": 23.58,
+      "pts": 8.42,
+      "reb": 5.29,
+      "ast": 2.25
     },
     {
       "id": "4592479",
       "name": "Julian Champagnie",
       "team": "SAS",
-      "games": 23,
-      "minutes": 27.78,
-      "pts": 11.22,
-      "reb": 4.57,
-      "ast": 1.65
+      "games": 24,
+      "minutes": 27.5,
+      "pts": 11.0,
+      "reb": 4.46,
+      "ast": 1.67
     },
     {
       "id": "4713010",
@@ -982,11 +982,11 @@
       "id": "5061568",
       "name": "Carter Bryant",
       "team": "SAS",
-      "games": 22,
-      "minutes": 13.23,
-      "pts": 4.14,
-      "reb": 2.14,
-      "ast": 0.82
+      "games": 23,
+      "minutes": 13.26,
+      "pts": 3.96,
+      "reb": 2.04,
+      "ast": 0.78
     },
     {
       "id": "5105337",
@@ -1002,11 +1002,11 @@
       "id": "3064560",
       "name": "Luke Kornet",
       "team": "SAS",
-      "games": 23,
-      "minutes": 15.17,
-      "pts": 3.91,
-      "reb": 3.87,
-      "ast": 1.3
+      "games": 24,
+      "minutes": 15.04,
+      "pts": 3.92,
+      "reb": 3.79,
+      "ast": 1.25
     },
     {
       "id": "5105809",
@@ -1032,21 +1032,21 @@
       "id": "4431680",
       "name": "Onyeka Okongwu",
       "team": "ATL",
-      "games": 21,
-      "minutes": 30.95,
-      "pts": 13.71,
-      "reb": 8.05,
-      "ast": 2.38
+      "games": 22,
+      "minutes": 30.82,
+      "pts": 13.55,
+      "reb": 7.86,
+      "ast": 2.36
     },
     {
       "id": "4701230",
       "name": "Jalen Johnson",
       "team": "ATL",
-      "games": 18,
+      "games": 19,
       "minutes": 34.11,
-      "pts": 20.72,
-      "reb": 9.39,
-      "ast": 6.56
+      "pts": 20.84,
+      "reb": 9.37,
+      "ast": 6.53
     },
     {
       "id": "2490149",
@@ -1062,61 +1062,61 @@
       "id": "4278039",
       "name": "Nickeil Alexander-Walker",
       "team": "ATL",
-      "games": 21,
-      "minutes": 31.38,
-      "pts": 20.33,
-      "reb": 3.33,
-      "ast": 2.86
+      "games": 22,
+      "minutes": 31.36,
+      "pts": 20.36,
+      "reb": 3.32,
+      "ast": 2.82
     },
     {
       "id": "4869342",
       "name": "Dyson Daniels",
       "team": "ATL",
-      "games": 21,
-      "minutes": 32.14,
-      "pts": 9.38,
-      "reb": 7.95,
-      "ast": 5.81
+      "games": 22,
+      "minutes": 32.41,
+      "pts": 9.73,
+      "reb": 8.05,
+      "ast": 5.68
     },
     {
       "id": "3146557",
       "name": "Jock Landale",
       "team": "ATL",
-      "games": 9,
-      "minutes": 15.44,
-      "pts": 6.78,
-      "reb": 4.89,
-      "ast": 1.67
+      "games": 10,
+      "minutes": 14.3,
+      "pts": 6.3,
+      "reb": 4.4,
+      "ast": 1.5
     },
     {
       "id": "4397020",
       "name": "Luguentz Dort",
       "team": "ATL",
-      "games": 21,
-      "minutes": 25.43,
-      "pts": 10.14,
-      "reb": 3.19,
-      "ast": 1.33
+      "games": 22,
+      "minutes": 24.45,
+      "pts": 9.82,
+      "reb": 3.05,
+      "ast": 1.27
     },
     {
       "id": "4397183",
       "name": "Aaron Wiggins",
       "team": "ATL",
-      "games": 21,
-      "minutes": 25.29,
-      "pts": 13.81,
-      "reb": 3.33,
-      "ast": 2.29
+      "games": 22,
+      "minutes": 25.55,
+      "pts": 14.0,
+      "reb": 3.5,
+      "ast": 2.32
     },
     {
       "id": "5149077",
       "name": "Kingston Flemings",
       "team": "ATL",
-      "games": 17,
-      "minutes": 22.71,
-      "pts": 7.18,
-      "reb": 2.88,
-      "ast": 4.18
+      "games": 18,
+      "minutes": 23.17,
+      "pts": 7.0,
+      "reb": 3.06,
+      "ast": 4.44
     },
     {
       "id": "4432573",
@@ -2572,81 +2572,81 @@
       "id": "4278049",
       "name": "Daniel Gafford",
       "team": "DAL",
-      "games": 21,
-      "minutes": 22.71,
-      "pts": 8.38,
-      "reb": 5.43,
-      "ast": 2.0
+      "games": 22,
+      "minutes": 23.18,
+      "pts": 9.45,
+      "reb": 5.68,
+      "ast": 2.14
     },
     {
       "id": "4278078",
       "name": "P.J. Washington",
       "team": "DAL",
-      "games": 19,
-      "minutes": 30.47,
-      "pts": 13.74,
-      "reb": 6.68,
-      "ast": 1.21
+      "games": 20,
+      "minutes": 30.9,
+      "pts": 13.95,
+      "reb": 6.75,
+      "ast": 1.25
     },
     {
       "id": "5041939",
       "name": "Cooper Flagg",
       "team": "DAL",
-      "games": 20,
-      "minutes": 33.95,
-      "pts": 24.6,
-      "reb": 6.45,
-      "ast": 6.85
+      "games": 21,
+      "minutes": 34.29,
+      "pts": 25.24,
+      "reb": 6.48,
+      "ast": 6.9
     },
     {
       "id": "6442",
       "name": "Kyrie Irving",
       "team": "DAL",
-      "games": 17,
-      "minutes": 31.18,
-      "pts": 20.53,
-      "reb": 3.71,
-      "ast": 4.76
+      "games": 18,
+      "minutes": 31.11,
+      "pts": 20.28,
+      "reb": 3.72,
+      "ast": 4.94
     },
     {
       "id": "4432582",
       "name": "Max Christie",
       "team": "DAL",
-      "games": 18,
-      "minutes": 17.5,
-      "pts": 6.72,
-      "reb": 2.61,
-      "ast": 1.0
+      "games": 19,
+      "minutes": 17.47,
+      "pts": 6.53,
+      "reb": 2.58,
+      "ast": 0.95
     },
     {
       "id": "4278594",
       "name": "Naji Marshall",
       "team": "DAL",
-      "games": 18,
-      "minutes": 24.0,
-      "pts": 10.56,
-      "reb": 2.61,
-      "ast": 3.5
+      "games": 19,
+      "minutes": 23.0,
+      "pts": 10.0,
+      "reb": 2.53,
+      "ast": 3.32
     },
     {
       "id": "4873153",
       "name": "Morez Johnson Jr.",
       "team": "DAL",
-      "games": 20,
-      "minutes": 18.0,
-      "pts": 6.6,
-      "reb": 4.8,
-      "ast": 1.5
+      "games": 21,
+      "minutes": 17.81,
+      "pts": 6.48,
+      "reb": 4.67,
+      "ast": 1.48
     },
     {
       "id": "5211175",
       "name": "Zaccharie Risacher",
       "team": "DAL",
-      "games": 21,
-      "minutes": 24.14,
-      "pts": 8.71,
-      "reb": 4.81,
-      "ast": 1.14
+      "games": 22,
+      "minutes": 24.09,
+      "pts": 8.59,
+      "reb": 4.77,
+      "ast": 1.18
     },
     {
       "id": "5279129",
@@ -3822,10 +3822,10 @@
       "id": "4280151",
       "name": "Corey Kispert",
       "team": "ATL",
-      "games": 14,
-      "minutes": 13.29,
-      "pts": 9.14,
-      "reb": 1.93,
+      "games": 15,
+      "minutes": 13.67,
+      "pts": 9.0,
+      "reb": 2.2,
       "ast": 1.07
     },
     {
@@ -3842,11 +3842,11 @@
       "id": "5106262",
       "name": "Zuby Ejiofor",
       "team": "ATL",
-      "games": 15,
-      "minutes": 13.47,
-      "pts": 5.07,
-      "reb": 3.27,
-      "ast": 1.33
+      "games": 16,
+      "minutes": 13.88,
+      "pts": 4.88,
+      "reb": 3.31,
+      "ast": 1.44
     },
     {
       "id": "5211176",
@@ -3892,11 +3892,11 @@
       "id": "4896372",
       "name": "Walter Clayton Jr.",
       "team": "DAL",
-      "games": 20,
-      "minutes": 17.95,
-      "pts": 7.15,
-      "reb": 2.6,
-      "ast": 3.15
+      "games": 21,
+      "minutes": 17.33,
+      "pts": 6.81,
+      "reb": 2.48,
+      "ast": 3.05
     },
     {
       "id": "4398207",
@@ -4892,11 +4892,11 @@
       "id": "4593125",
       "name": "Santi Aldama",
       "team": "DAL",
-      "games": 12,
-      "minutes": 12.5,
-      "pts": 6.25,
-      "reb": 2.58,
-      "ast": 0.58
+      "games": 13,
+      "minutes": 14.0,
+      "pts": 6.15,
+      "reb": 3.23,
+      "ast": 0.77
     },
     {
       "id": "4433159",
@@ -5082,11 +5082,11 @@
       "id": "4870562",
       "name": "Dominick Barlow",
       "team": "PHI",
-      "games": 5,
-      "minutes": 18.2,
-      "pts": 11.0,
-      "reb": 6.2,
-      "ast": 0.6
+      "games": 6,
+      "minutes": 19.33,
+      "pts": 10.5,
+      "reb": 6.0,
+      "ast": 0.5
     },
     {
       "id": "4702670",
