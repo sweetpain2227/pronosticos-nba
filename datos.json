@@ -1,24 +1,8 @@
 {
-  "updated": "2026-12-08T23:35:35.546815+00:00",
-  "date": "2026-12-08",
+  "updated": "2026-12-10T03:09:12.332386+00:00",
+  "date": "2026-12-09",
   "window": "Temporada regular actual (partidos recuperados de ESPN)",
   "matchups": {
-    "ATL": [
-      "BOS",
-      1
-    ],
-    "BOS": [
-      "ATL",
-      0
-    ],
-    "MEM": [
-      "SAS",
-      1
-    ],
-    "SAS": [
-      "MEM",
-      0
-    ],
     "CHA": [
       "NYK",
       1
@@ -123,40 +107,24 @@
       "LAC",
       0
     ],
-    "TBD": [
-      "TBD",
+    "BOS": [
+      "SAS",
       1
+    ],
+    "SAS": [
+      "BOS",
+      0
+    ],
+    "MEM": [
+      "MIL",
+      1
+    ],
+    "ATL": [
+      "POR",
+      0
     ]
   },
   "games": {
-    "ATL": {
-      "opponent": "BOS",
-      "home": 1,
-      "start": "2026-12-09T00:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401937079"
-    },
-    "BOS": {
-      "opponent": "ATL",
-      "home": 0,
-      "start": "2026-12-09T00:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401937079"
-    },
-    "MEM": {
-      "opponent": "SAS",
-      "home": 1,
-      "start": "2026-12-09T02:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401937080"
-    },
-    "SAS": {
-      "opponent": "MEM",
-      "home": 0,
-      "start": "2026-12-09T02:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401937080"
-    },
     "CHA": {
       "opponent": "NYK",
       "home": 1,
@@ -339,12 +307,33 @@
       "status": "scheduled",
       "event_id": "401937117"
     },
-    "TBD": {
-      "opponent": "TBD",
+    "BOS": {
+      "opponent": "SAS",
       "home": 1,
       "start": "2026-12-12T01:00:00+00:00",
       "status": "scheduled",
       "event_id": "401909456"
+    },
+    "SAS": {
+      "opponent": "BOS",
+      "home": 0,
+      "start": "2026-12-12T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401909456"
+    },
+    "MEM": {
+      "opponent": "MIL",
+      "home": 1,
+      "start": "2026-12-12T22:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910090"
+    },
+    "ATL": {
+      "opponent": "POR",
+      "home": 0,
+      "start": "2026-12-13T03:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910097"
     }
   },
   "players": [
@@ -352,61 +341,61 @@
       "id": "4251",
       "name": "Paul George",
       "team": "BOS",
-      "games": 19,
-      "minutes": 30.37,
-      "pts": 19.11,
-      "reb": 5.26,
-      "ast": 3.95
+      "games": 20,
+      "minutes": 30.55,
+      "pts": 18.6,
+      "reb": 5.25,
+      "ast": 3.9
     },
     {
       "id": "4065648",
       "name": "Jayson Tatum",
       "team": "BOS",
-      "games": 21,
-      "minutes": 34.71,
-      "pts": 26.0,
-      "reb": 7.1,
-      "ast": 6.86
+      "games": 22,
+      "minutes": 34.82,
+      "pts": 26.32,
+      "reb": 7.23,
+      "ast": 6.68
     },
     {
       "id": "4351852",
       "name": "Mitchell Robinson",
       "team": "BOS",
-      "games": 17,
-      "minutes": 17.94,
-      "pts": 4.88,
-      "reb": 5.47,
-      "ast": 0.76
+      "games": 18,
+      "minutes": 18.11,
+      "pts": 5.0,
+      "reb": 6.0,
+      "ast": 0.72
     },
     {
       "id": "3078576",
       "name": "Derrick White",
       "team": "BOS",
-      "games": 22,
-      "minutes": 29.91,
-      "pts": 12.68,
-      "reb": 3.27,
+      "games": 23,
+      "minutes": 30.0,
+      "pts": 12.83,
+      "reb": 3.17,
       "ast": 5.0
     },
     {
       "id": "4683689",
       "name": "Jordan Walsh",
       "team": "BOS",
-      "games": 21,
-      "minutes": 14.81,
-      "pts": 5.24,
-      "reb": 3.0,
-      "ast": 0.43
+      "games": 22,
+      "minutes": 14.73,
+      "pts": 5.09,
+      "reb": 2.86,
+      "ast": 0.41
     },
     {
       "id": "4065804",
       "name": "Sam Hauser",
       "team": "BOS",
-      "games": 23,
-      "minutes": 20.87,
-      "pts": 7.83,
-      "reb": 3.0,
-      "ast": 1.13
+      "games": 24,
+      "minutes": 20.54,
+      "pts": 7.62,
+      "reb": 2.96,
+      "ast": 1.12
     },
     {
       "id": "4277951",
@@ -422,41 +411,41 @@
       "id": "4397424",
       "name": "Neemias Queta",
       "team": "BOS",
-      "games": 22,
-      "minutes": 23.41,
-      "pts": 10.64,
-      "reb": 7.32,
-      "ast": 1.86
+      "games": 23,
+      "minutes": 23.57,
+      "pts": 10.52,
+      "reb": 7.26,
+      "ast": 1.91
     },
     {
       "id": "4066354",
       "name": "Payton Pritchard",
       "team": "BOS",
-      "games": 23,
-      "minutes": 28.09,
-      "pts": 13.43,
-      "reb": 2.91,
-      "ast": 4.17
+      "games": 24,
+      "minutes": 28.29,
+      "pts": 13.71,
+      "reb": 2.88,
+      "ast": 4.21
     },
     {
       "id": "4593841",
       "name": "Baylor Scheierman",
       "team": "BOS",
-      "games": 23,
-      "minutes": 18.48,
-      "pts": 6.0,
-      "reb": 3.7,
-      "ast": 1.39
+      "games": 24,
+      "minutes": 18.5,
+      "pts": 5.83,
+      "reb": 3.62,
+      "ast": 1.42
     },
     {
       "id": "5175647",
       "name": "Hugo Gonzalez",
       "team": "BOS",
-      "games": 23,
-      "minutes": 13.96,
-      "pts": 3.83,
-      "reb": 2.61,
-      "ast": 0.78
+      "games": 24,
+      "minutes": 13.88,
+      "pts": 4.12,
+      "reb": 2.54,
+      "ast": 0.75
     },
     {
       "id": "3157465",
@@ -892,101 +881,101 @@
       "id": "5104157",
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "games": 22,
-      "minutes": 31.23,
-      "pts": 31.41,
-      "reb": 12.18,
-      "ast": 3.14
+      "games": 23,
+      "minutes": 31.39,
+      "pts": 31.57,
+      "reb": 12.26,
+      "ast": 3.04
     },
     {
       "id": "4066259",
       "name": "De'Aaron Fox",
       "team": "SAS",
-      "games": 21,
-      "minutes": 29.57,
-      "pts": 12.71,
+      "games": 22,
+      "minutes": 29.68,
+      "pts": 12.73,
       "reb": 4.05,
-      "ast": 5.71
+      "ast": 5.77
     },
     {
       "id": "4395630",
       "name": "Devin Vassell",
       "team": "SAS",
-      "games": 22,
-      "minutes": 30.95,
-      "pts": 11.68,
-      "reb": 3.82,
-      "ast": 3.05
+      "games": 23,
+      "minutes": 31.13,
+      "pts": 11.87,
+      "reb": 3.78,
+      "ast": 3.13
     },
     {
       "id": "4845367",
       "name": "Stephon Castle",
       "team": "SAS",
-      "games": 23,
-      "minutes": 30.83,
-      "pts": 17.48,
-      "reb": 5.61,
-      "ast": 6.52
+      "games": 24,
+      "minutes": 30.88,
+      "pts": 17.58,
+      "reb": 5.54,
+      "ast": 6.42
     },
     {
       "id": "5037871",
       "name": "Dylan Harper",
       "team": "SAS",
-      "games": 19,
-      "minutes": 31.16,
-      "pts": 19.63,
-      "reb": 5.11,
-      "ast": 4.47
+      "games": 20,
+      "minutes": 30.0,
+      "pts": 18.9,
+      "reb": 4.9,
+      "ast": 4.25
     },
     {
       "id": "6578",
       "name": "Harrison Barnes",
       "team": "SAS",
-      "games": 21,
-      "minutes": 14.0,
-      "pts": 5.05,
-      "reb": 1.19,
-      "ast": 0.76
+      "games": 22,
+      "minutes": 13.86,
+      "pts": 4.82,
+      "reb": 1.23,
+      "ast": 0.86
     },
     {
       "id": "4395723",
       "name": "Keldon Johnson",
       "team": "SAS",
-      "games": 24,
-      "minutes": 23.58,
-      "pts": 8.42,
-      "reb": 5.29,
-      "ast": 2.25
+      "games": 25,
+      "minutes": 23.28,
+      "pts": 8.32,
+      "reb": 5.16,
+      "ast": 2.2
     },
     {
       "id": "4592479",
       "name": "Julian Champagnie",
       "team": "SAS",
-      "games": 24,
-      "minutes": 27.5,
-      "pts": 11.0,
-      "reb": 4.46,
-      "ast": 1.67
+      "games": 25,
+      "minutes": 27.68,
+      "pts": 10.8,
+      "reb": 4.56,
+      "ast": 1.68
     },
     {
       "id": "4713010",
       "name": "David Jones Garcia",
       "team": "SAS",
-      "games": 6,
-      "minutes": 3.33,
-      "pts": 1.0,
-      "reb": 0.17,
+      "games": 7,
+      "minutes": 3.0,
+      "pts": 0.86,
+      "reb": 0.43,
       "ast": 0.0
     },
     {
       "id": "5061568",
       "name": "Carter Bryant",
       "team": "SAS",
-      "games": 23,
-      "minutes": 13.26,
-      "pts": 3.96,
+      "games": 24,
+      "minutes": 13.42,
+      "pts": 3.79,
       "reb": 2.04,
-      "ast": 0.78
+      "ast": 0.79
     },
     {
       "id": "5105337",
@@ -1012,11 +1001,11 @@
       "id": "5105809",
       "name": "Tarris Reed Jr.",
       "team": "SAS",
-      "games": 13,
-      "minutes": 6.92,
-      "pts": 1.92,
-      "reb": 3.15,
-      "ast": 0.31
+      "games": 14,
+      "minutes": 7.21,
+      "pts": 1.79,
+      "reb": 3.36,
+      "ast": 0.29
     },
     {
       "id": "5107968",
@@ -1032,21 +1021,21 @@
       "id": "4431680",
       "name": "Onyeka Okongwu",
       "team": "ATL",
-      "games": 22,
-      "minutes": 30.82,
-      "pts": 13.55,
-      "reb": 7.86,
-      "ast": 2.36
+      "games": 23,
+      "minutes": 31.09,
+      "pts": 13.78,
+      "reb": 8.13,
+      "ast": 2.61
     },
     {
       "id": "4701230",
       "name": "Jalen Johnson",
       "team": "ATL",
-      "games": 19,
-      "minutes": 34.11,
-      "pts": 20.84,
-      "reb": 9.37,
-      "ast": 6.53
+      "games": 20,
+      "minutes": 34.25,
+      "pts": 20.5,
+      "reb": 9.25,
+      "ast": 6.4
     },
     {
       "id": "2490149",
@@ -1062,21 +1051,21 @@
       "id": "4278039",
       "name": "Nickeil Alexander-Walker",
       "team": "ATL",
-      "games": 22,
-      "minutes": 31.36,
-      "pts": 20.36,
-      "reb": 3.32,
-      "ast": 2.82
+      "games": 23,
+      "minutes": 31.57,
+      "pts": 20.35,
+      "reb": 3.43,
+      "ast": 2.87
     },
     {
       "id": "4869342",
       "name": "Dyson Daniels",
       "team": "ATL",
-      "games": 22,
-      "minutes": 32.41,
-      "pts": 9.73,
-      "reb": 8.05,
-      "ast": 5.68
+      "games": 23,
+      "minutes": 32.57,
+      "pts": 9.78,
+      "reb": 8.13,
+      "ast": 5.61
     },
     {
       "id": "3146557",
@@ -1102,21 +1091,21 @@
       "id": "4397183",
       "name": "Aaron Wiggins",
       "team": "ATL",
-      "games": 22,
-      "minutes": 25.55,
-      "pts": 14.0,
-      "reb": 3.5,
-      "ast": 2.32
+      "games": 23,
+      "minutes": 25.91,
+      "pts": 14.09,
+      "reb": 3.35,
+      "ast": 2.3
     },
     {
       "id": "5149077",
       "name": "Kingston Flemings",
       "team": "ATL",
-      "games": 18,
-      "minutes": 23.17,
-      "pts": 7.0,
-      "reb": 3.06,
-      "ast": 4.44
+      "games": 19,
+      "minutes": 23.26,
+      "pts": 6.89,
+      "reb": 2.89,
+      "ast": 4.37
     },
     {
       "id": "4432573",
@@ -2272,11 +2261,11 @@
       "id": "4903027",
       "name": "Cedric Coward",
       "team": "MEM",
-      "games": 23,
-      "minutes": 28.91,
-      "pts": 15.57,
+      "games": 24,
+      "minutes": 29.12,
+      "pts": 15.62,
       "reb": 8.0,
-      "ast": 3.22
+      "ast": 3.25
     },
     {
       "id": "5041935",
@@ -2292,21 +2281,21 @@
       "id": "5112087",
       "name": "Jaylen Wells",
       "team": "MEM",
-      "games": 24,
-      "minutes": 26.21,
-      "pts": 11.04,
-      "reb": 3.38,
-      "ast": 1.21
+      "games": 25,
+      "minutes": 26.2,
+      "pts": 10.88,
+      "reb": 3.4,
+      "ast": 1.2
     },
     {
       "id": "4600663",
       "name": "Zach Edey",
       "team": "MEM",
-      "games": 18,
-      "minutes": 20.06,
-      "pts": 8.61,
-      "reb": 6.89,
-      "ast": 0.83
+      "games": 19,
+      "minutes": 20.0,
+      "pts": 8.42,
+      "reb": 7.11,
+      "ast": 0.84
     },
     {
       "id": "4065733",
@@ -2342,31 +2331,31 @@
       "id": "4593016",
       "name": "Quinten Post",
       "team": "MEM",
-      "games": 15,
-      "minutes": 10.73,
-      "pts": 3.8,
-      "reb": 2.2,
-      "ast": 0.33
+      "games": 16,
+      "minutes": 10.12,
+      "pts": 3.56,
+      "reb": 2.12,
+      "ast": 0.31
     },
     {
       "id": "4431785",
       "name": "Scotty Pippen Jr.",
       "team": "MEM",
-      "games": 5,
-      "minutes": 16.2,
-      "pts": 6.4,
-      "reb": 2.2,
-      "ast": 2.2
+      "games": 6,
+      "minutes": 16.67,
+      "pts": 7.17,
+      "reb": 2.0,
+      "ast": 2.0
     },
     {
       "id": "4433083",
       "name": "Cam Spencer",
       "team": "MEM",
-      "games": 24,
-      "minutes": 24.0,
-      "pts": 12.75,
-      "reb": 3.17,
-      "ast": 5.67
+      "games": 25,
+      "minutes": 24.52,
+      "pts": 12.84,
+      "reb": 3.28,
+      "ast": 5.68
     },
     {
       "id": "3149673",
@@ -3822,11 +3811,11 @@
       "id": "4280151",
       "name": "Corey Kispert",
       "team": "ATL",
-      "games": 15,
-      "minutes": 13.67,
-      "pts": 9.0,
-      "reb": 2.2,
-      "ast": 1.07
+      "games": 16,
+      "minutes": 14.31,
+      "pts": 9.12,
+      "reb": 2.56,
+      "ast": 1.0
     },
     {
       "id": "4873201",
@@ -3842,11 +3831,11 @@
       "id": "5106262",
       "name": "Zuby Ejiofor",
       "team": "ATL",
-      "games": 16,
-      "minutes": 13.88,
-      "pts": 4.88,
-      "reb": 3.31,
-      "ast": 1.44
+      "games": 17,
+      "minutes": 13.71,
+      "pts": 4.65,
+      "reb": 3.18,
+      "ast": 1.35
     },
     {
       "id": "5211176",
@@ -4062,21 +4051,21 @@
       "id": "4594326",
       "name": "Kris Murray",
       "team": "MEM",
-      "games": 20,
-      "minutes": 17.3,
-      "pts": 4.05,
-      "reb": 2.6,
-      "ast": 1.2
+      "games": 21,
+      "minutes": 17.57,
+      "pts": 4.1,
+      "reb": 2.52,
+      "ast": 1.19
     },
     {
       "id": "4432810",
       "name": "Isaiah Stewart",
       "team": "MEM",
-      "games": 18,
-      "minutes": 18.67,
-      "pts": 10.56,
-      "reb": 4.0,
-      "ast": 0.78
+      "games": 19,
+      "minutes": 18.74,
+      "pts": 10.42,
+      "reb": 4.11,
+      "ast": 0.74
     },
     {
       "id": "4709138",
@@ -4172,11 +4161,11 @@
       "id": "3134916",
       "name": "Jordan McLaughlin",
       "team": "SAS",
-      "games": 16,
-      "minutes": 10.44,
-      "pts": 2.56,
-      "reb": 1.56,
-      "ast": 1.38
+      "games": 17,
+      "minutes": 10.47,
+      "pts": 2.88,
+      "reb": 1.53,
+      "ast": 1.29
     },
     {
       "id": "5105806",
@@ -4322,11 +4311,11 @@
       "id": "4684806",
       "name": "Taylor Hendricks",
       "team": "MEM",
-      "games": 19,
-      "minutes": 17.63,
-      "pts": 8.58,
-      "reb": 3.63,
-      "ast": 0.84
+      "games": 20,
+      "minutes": 18.15,
+      "pts": 8.65,
+      "reb": 3.8,
+      "ast": 0.9
     },
     {
       "id": "5041951",
@@ -4612,11 +4601,11 @@
       "id": "4595400",
       "name": "Olivier-Maxence Prosper",
       "team": "MEM",
-      "games": 17,
-      "minutes": 12.24,
-      "pts": 5.24,
-      "reb": 2.35,
-      "ast": 0.53
+      "games": 18,
+      "minutes": 12.22,
+      "pts": 5.39,
+      "reb": 2.28,
+      "ast": 0.5
     },
     {
       "id": "5231919",
@@ -4712,21 +4701,21 @@
       "id": "4683934",
       "name": "Jahmai Mashack",
       "team": "MEM",
-      "games": 12,
-      "minutes": 12.25,
-      "pts": 1.08,
-      "reb": 1.67,
-      "ast": 1.33
+      "games": 13,
+      "minutes": 12.15,
+      "pts": 1.0,
+      "reb": 1.69,
+      "ast": 1.38
     },
     {
       "id": "4781746",
       "name": "Javon Small",
       "team": "MEM",
-      "games": 16,
-      "minutes": 19.19,
-      "pts": 8.25,
+      "games": 17,
+      "minutes": 18.71,
+      "pts": 8.06,
       "reb": 2.88,
-      "ast": 4.12
+      "ast": 4.06
     },
     {
       "id": "4431734",
@@ -5272,6 +5261,6 @@
   "warnings": {
     "dates_failed": [],
     "team_schedules_failed": [],
-    "calendar_teams_found": 31
+    "calendar_teams_found": 30
   }
 }
