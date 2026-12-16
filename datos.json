@@ -1,16 +1,8 @@
 {
-  "updated": "2026-12-15T10:06:19.998731+00:00",
+  "updated": "2026-12-16T05:58:11.020646+00:00",
   "date": "2026-12-15",
   "window": "Temporada regular actual (partidos recuperados de ESPN)",
   "matchups": {
-    "CLE": [
-      "SAS",
-      1
-    ],
-    "SAS": [
-      "CLE",
-      0
-    ],
     "POR": [
       "DEN",
       1
@@ -55,6 +47,10 @@
       "CLE",
       1
     ],
+    "CLE": [
+      "SAS",
+      1
+    ],
     "BKN": [
       "DAL",
       1
@@ -66,6 +62,10 @@
     "TOR": [
       "SAS",
       1
+    ],
+    "SAS": [
+      "CLE",
+      0
     ],
     "CHI": [
       "UTA",
@@ -125,32 +125,18 @@
     ]
   },
   "games": {
-    "CLE": {
-      "opponent": "SAS",
-      "home": 1,
-      "start": "2026-12-16T01:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401910115"
-    },
-    "SAS": {
-      "opponent": "CLE",
-      "home": 0,
-      "start": "2026-12-16T01:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401910115"
-    },
     "POR": {
       "opponent": "DEN",
       "home": 1,
       "start": "2026-12-16T04:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "event_id": "401910116"
     },
     "DEN": {
       "opponent": "POR",
       "home": 0,
       "start": "2026-12-16T04:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "event_id": "401910116"
     },
     "BOS": {
@@ -216,6 +202,13 @@
       "status": "scheduled",
       "event_id": "401910121"
     },
+    "CLE": {
+      "opponent": "SAS",
+      "home": 1,
+      "start": "2026-12-16T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910115"
+    },
     "BKN": {
       "opponent": "DAL",
       "home": 1,
@@ -236,6 +229,13 @@
       "start": "2026-12-17T00:30:00+00:00",
       "status": "scheduled",
       "event_id": "401910123"
+    },
+    "SAS": {
+      "opponent": "CLE",
+      "home": 0,
+      "start": "2026-12-16T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910115"
     },
     "CHI": {
       "opponent": "UTA",
@@ -881,11 +881,11 @@
       "id": "5104157",
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "games": 25,
-      "minutes": 32.0,
-      "pts": 32.08,
-      "reb": 12.44,
-      "ast": 3.16
+      "games": 26,
+      "minutes": 31.96,
+      "pts": 32.35,
+      "reb": 12.42,
+      "ast": 3.08
     },
     {
       "id": "4066259",
@@ -901,21 +901,21 @@
       "id": "4395630",
       "name": "Devin Vassell",
       "team": "SAS",
-      "games": 25,
-      "minutes": 31.44,
-      "pts": 11.92,
-      "reb": 3.92,
-      "ast": 3.04
+      "games": 26,
+      "minutes": 31.62,
+      "pts": 12.08,
+      "reb": 3.85,
+      "ast": 2.92
     },
     {
       "id": "4845367",
       "name": "Stephon Castle",
       "team": "SAS",
-      "games": 26,
-      "minutes": 31.42,
-      "pts": 17.46,
-      "reb": 5.54,
-      "ast": 6.35
+      "games": 27,
+      "minutes": 31.59,
+      "pts": 17.67,
+      "reb": 5.56,
+      "ast": 6.63
     },
     {
       "id": "5037871",
@@ -931,11 +931,11 @@
       "id": "6578",
       "name": "Harrison Barnes",
       "team": "SAS",
-      "games": 24,
-      "minutes": 14.08,
-      "pts": 4.58,
-      "reb": 1.29,
-      "ast": 0.83
+      "games": 25,
+      "minutes": 14.04,
+      "pts": 4.56,
+      "reb": 1.32,
+      "ast": 0.84
     },
     {
       "id": "4395723",
@@ -951,11 +951,11 @@
       "id": "4592479",
       "name": "Julian Champagnie",
       "team": "SAS",
-      "games": 27,
-      "minutes": 27.85,
-      "pts": 10.26,
-      "reb": 4.56,
-      "ast": 1.67
+      "games": 28,
+      "minutes": 28.0,
+      "pts": 10.11,
+      "reb": 4.54,
+      "ast": 1.68
     },
     {
       "id": "4713010",
@@ -971,11 +971,11 @@
       "id": "5061568",
       "name": "Carter Bryant",
       "team": "SAS",
-      "games": 26,
-      "minutes": 14.42,
-      "pts": 4.0,
-      "reb": 2.23,
-      "ast": 0.81
+      "games": 27,
+      "minutes": 14.85,
+      "pts": 4.04,
+      "reb": 2.26,
+      "ast": 0.89
     },
     {
       "id": "5105337",
@@ -1001,21 +1001,21 @@
       "id": "5105809",
       "name": "Tarris Reed Jr.",
       "team": "SAS",
-      "games": 16,
-      "minutes": 7.06,
-      "pts": 1.56,
-      "reb": 3.12,
-      "ast": 0.25
+      "games": 17,
+      "minutes": 7.71,
+      "pts": 1.94,
+      "reb": 3.18,
+      "ast": 0.24
     },
     {
       "id": "5107968",
       "name": "Ja'Kobi Gillespie",
       "team": "SAS",
-      "games": 6,
-      "minutes": 8.83,
-      "pts": 4.17,
-      "reb": 0.67,
-      "ast": 1.0
+      "games": 7,
+      "minutes": 9.14,
+      "pts": 3.57,
+      "reb": 0.71,
+      "ast": 1.14
     },
     {
       "id": "4431680",
@@ -3561,51 +3561,51 @@
       "id": "4066328",
       "name": "Jarrett Allen",
       "team": "CLE",
-      "games": 22,
-      "minutes": 27.86,
-      "pts": 12.68,
-      "reb": 8.27,
-      "ast": 1.73
+      "games": 23,
+      "minutes": 28.04,
+      "pts": 12.78,
+      "reb": 8.43,
+      "ast": 1.74
     },
     {
       "id": "4432158",
       "name": "Evan Mobley",
       "team": "CLE",
-      "games": 14,
-      "minutes": 31.86,
-      "pts": 16.43,
-      "reb": 7.43,
-      "ast": 3.43
+      "games": 15,
+      "minutes": 32.07,
+      "pts": 16.13,
+      "reb": 7.47,
+      "ast": 3.47
     },
     {
       "id": "3992",
       "name": "James Harden",
       "team": "CLE",
-      "games": 23,
-      "minutes": 33.61,
-      "pts": 18.7,
-      "reb": 4.61,
-      "ast": 6.35
+      "games": 24,
+      "minutes": 33.71,
+      "pts": 18.92,
+      "reb": 4.62,
+      "ast": 6.46
     },
     {
       "id": "3908809",
       "name": "Donovan Mitchell",
       "team": "CLE",
-      "games": 24,
-      "minutes": 33.67,
-      "pts": 25.62,
-      "reb": 4.46,
-      "ast": 5.12
+      "games": 25,
+      "minutes": 33.76,
+      "pts": 25.52,
+      "reb": 4.52,
+      "ast": 5.2
     },
     {
       "id": "4576087",
       "name": "Peyton Watson",
       "team": "CLE",
-      "games": 21,
-      "minutes": 27.71,
-      "pts": 11.05,
-      "reb": 4.43,
-      "ast": 2.33
+      "games": 22,
+      "minutes": 27.41,
+      "pts": 11.0,
+      "reb": 4.32,
+      "ast": 2.23
     },
     {
       "id": "2995706",
@@ -3621,21 +3621,21 @@
       "id": "4066757",
       "name": "Sam Merrill",
       "team": "CLE",
-      "games": 19,
-      "minutes": 23.63,
-      "pts": 7.95,
-      "reb": 2.74,
+      "games": 20,
+      "minutes": 23.95,
+      "pts": 8.15,
+      "reb": 2.7,
       "ast": 2.0
     },
     {
       "id": "4683747",
       "name": "Jaylon Tyson",
       "team": "CLE",
-      "games": 15,
-      "minutes": 24.6,
-      "pts": 7.53,
-      "reb": 3.47,
-      "ast": 2.27
+      "games": 16,
+      "minutes": 23.88,
+      "pts": 7.06,
+      "reb": 3.25,
+      "ast": 2.12
     },
     {
       "id": "4701233",
@@ -3651,11 +3651,11 @@
       "id": "5023693",
       "name": "Tyrese Proctor",
       "team": "CLE",
-      "games": 24,
-      "minutes": 19.83,
-      "pts": 7.71,
-      "reb": 2.67,
-      "ast": 2.21
+      "games": 25,
+      "minutes": 19.24,
+      "pts": 7.4,
+      "reb": 2.6,
+      "ast": 2.12
     },
     {
       "id": "3064290",
@@ -4161,11 +4161,11 @@
       "id": "3134916",
       "name": "Jordan McLaughlin",
       "team": "SAS",
-      "games": 19,
-      "minutes": 10.47,
-      "pts": 2.63,
-      "reb": 1.53,
-      "ast": 1.32
+      "games": 20,
+      "minutes": 10.7,
+      "pts": 2.75,
+      "reb": 1.5,
+      "ast": 1.45
     },
     {
       "id": "5105806",
@@ -4321,11 +4321,11 @@
       "id": "5041951",
       "name": "Meleek Thomas",
       "team": "CLE",
-      "games": 20,
-      "minutes": 22.7,
-      "pts": 11.95,
-      "reb": 2.6,
-      "ast": 1.8
+      "games": 21,
+      "minutes": 22.43,
+      "pts": 12.0,
+      "reb": 2.57,
+      "ast": 1.76
     },
     {
       "id": "4683750",
@@ -4575,7 +4575,7 @@
       "minutes": 22.0,
       "pts": 6.41,
       "reb": 3.41,
-      "ast": 2.71
+      "ast": 2.76
     },
     {
       "id": "4278077",
@@ -4871,11 +4871,11 @@
       "id": "4702134",
       "name": "Norchad Omier",
       "team": "CLE",
-      "games": 9,
-      "minutes": 13.0,
-      "pts": 3.67,
+      "games": 10,
+      "minutes": 13.2,
+      "pts": 3.7,
       "reb": 5.0,
-      "ast": 1.33
+      "ast": 1.2
     },
     {
       "id": "4593125",
@@ -5281,11 +5281,11 @@
       "id": "6440",
       "name": "Tobias Harris",
       "team": "SAS",
-      "games": 1,
-      "minutes": 15.0,
-      "pts": 6.0,
-      "reb": 4.0,
-      "ast": 1.0
+      "games": 2,
+      "minutes": 18.5,
+      "pts": 8.5,
+      "reb": 5.0,
+      "ast": 1.5
     },
     {
       "id": "5106708",
