@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T18:47:44.471908+00:00",
-  "date": "2026-12-24",
+  "updated": "2026-12-25T18:44:53.948658+00:00",
+  "date": "2026-12-25",
   "window": "Temporada regular actual (partidos recuperados de ESPN)",
   "matchups": {
     "NYK": [
@@ -129,14 +129,14 @@
       "opponent": "SAS",
       "home": 1,
       "start": "2026-12-25T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "event_id": "401909097"
     },
     "SAS": {
       "opponent": "NYK",
       "home": 0,
       "start": "2026-12-25T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "event_id": "401909097"
     },
     "BOS": {
