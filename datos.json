@@ -1,48 +1,8 @@
 {
-  "updated": "2026-12-25T18:44:53.948658+00:00",
-  "date": "2026-12-25",
+  "updated": "2026-12-26T17:41:55.875961+00:00",
+  "date": "2026-12-26",
   "window": "Temporada regular actual (partidos recuperados de ESPN)",
   "matchups": {
-    "NYK": [
-      "SAS",
-      1
-    ],
-    "SAS": [
-      "NYK",
-      0
-    ],
-    "BOS": [
-      "MIA",
-      1
-    ],
-    "MIA": [
-      "BOS",
-      0
-    ],
-    "LAL": [
-      "PHI",
-      1
-    ],
-    "PHI": [
-      "LAL",
-      0
-    ],
-    "MIN": [
-      "OKC",
-      1
-    ],
-    "OKC": [
-      "MIN",
-      0
-    ],
-    "GSW": [
-      "DEN",
-      1
-    ],
-    "DEN": [
-      "GSW",
-      0
-    ],
     "WAS": [
       "POR",
       1
@@ -111,8 +71,20 @@
       "OKC",
       1
     ],
+    "OKC": [
+      "HOU",
+      0
+    ],
     "CLE": [
       "WAS",
+      1
+    ],
+    "MIA": [
+      "CHA",
+      1
+    ],
+    "NYK": [
+      "BKN",
       1
     ],
     "MIL": [
@@ -122,79 +94,37 @@
     "SAC": [
       "UTA",
       1
+    ],
+    "SAS": [
+      "ATL",
+      1
+    ],
+    "DEN": [
+      "IND",
+      1
+    ],
+    "GSW": [
+      "MIN",
+      1
+    ],
+    "MIN": [
+      "GSW",
+      0
+    ],
+    "PHI": [
+      "LAC",
+      0
+    ],
+    "LAL": [
+      "MEM",
+      1
+    ],
+    "BOS": [
+      "CLE",
+      1
     ]
   },
   "games": {
-    "NYK": {
-      "opponent": "SAS",
-      "home": 1,
-      "start": "2026-12-25T17:00:00+00:00",
-      "status": "live",
-      "event_id": "401909097"
-    },
-    "SAS": {
-      "opponent": "NYK",
-      "home": 0,
-      "start": "2026-12-25T17:00:00+00:00",
-      "status": "live",
-      "event_id": "401909097"
-    },
-    "BOS": {
-      "opponent": "MIA",
-      "home": 1,
-      "start": "2026-12-25T19:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909098"
-    },
-    "MIA": {
-      "opponent": "BOS",
-      "home": 0,
-      "start": "2026-12-25T19:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909098"
-    },
-    "LAL": {
-      "opponent": "PHI",
-      "home": 1,
-      "start": "2026-12-25T22:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909099"
-    },
-    "PHI": {
-      "opponent": "LAL",
-      "home": 0,
-      "start": "2026-12-25T22:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909099"
-    },
-    "MIN": {
-      "opponent": "OKC",
-      "home": 1,
-      "start": "2026-12-26T01:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909100"
-    },
-    "OKC": {
-      "opponent": "MIN",
-      "home": 0,
-      "start": "2026-12-26T01:00:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909100"
-    },
-    "GSW": {
-      "opponent": "DEN",
-      "home": 1,
-      "start": "2026-12-26T03:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909101"
-    },
-    "DEN": {
-      "opponent": "GSW",
-      "home": 0,
-      "start": "2026-12-26T03:30:00+00:00",
-      "status": "scheduled",
-      "event_id": "401909101"
-    },
     "WAS": {
       "opponent": "POR",
       "home": 1,
@@ -314,12 +244,33 @@
       "status": "scheduled",
       "event_id": "401910195"
     },
+    "OKC": {
+      "opponent": "HOU",
+      "home": 0,
+      "start": "2026-12-27T20:30:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910195"
+    },
     "CLE": {
       "opponent": "WAS",
       "home": 1,
       "start": "2026-12-27T23:00:00+00:00",
       "status": "scheduled",
       "event_id": "401910196"
+    },
+    "MIA": {
+      "opponent": "CHA",
+      "home": 1,
+      "start": "2026-12-27T23:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910197"
+    },
+    "NYK": {
+      "opponent": "BKN",
+      "home": 1,
+      "start": "2026-12-27T23:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910198"
     },
     "MIL": {
       "opponent": "ORL",
@@ -334,6 +285,55 @@
       "start": "2026-12-27T23:00:00+00:00",
       "status": "scheduled",
       "event_id": "401910200"
+    },
+    "SAS": {
+      "opponent": "ATL",
+      "home": 1,
+      "start": "2026-12-28T00:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910202"
+    },
+    "DEN": {
+      "opponent": "IND",
+      "home": 1,
+      "start": "2026-12-28T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910203"
+    },
+    "GSW": {
+      "opponent": "MIN",
+      "home": 1,
+      "start": "2026-12-28T01:30:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910204"
+    },
+    "MIN": {
+      "opponent": "GSW",
+      "home": 0,
+      "start": "2026-12-28T01:30:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910204"
+    },
+    "PHI": {
+      "opponent": "LAC",
+      "home": 0,
+      "start": "2026-12-28T02:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910205"
+    },
+    "LAL": {
+      "opponent": "MEM",
+      "home": 1,
+      "start": "2026-12-28T02:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910206"
+    },
+    "BOS": {
+      "opponent": "CLE",
+      "home": 1,
+      "start": "2026-12-29T01:00:00+00:00",
+      "status": "scheduled",
+      "event_id": "401910208"
     }
   },
   "players": [
@@ -341,111 +341,111 @@
       "id": "4251",
       "name": "Paul George",
       "team": "BOS",
-      "games": 25,
-      "minutes": 30.8,
-      "pts": 19.12,
-      "reb": 4.88,
-      "ast": 3.72
+      "games": 26,
+      "minutes": 30.58,
+      "pts": 18.62,
+      "reb": 4.81,
+      "ast": 3.65
     },
     {
       "id": "4065648",
       "name": "Jayson Tatum",
       "team": "BOS",
-      "games": 28,
-      "minutes": 35.43,
-      "pts": 27.18,
-      "reb": 7.54,
-      "ast": 6.79
+      "games": 29,
+      "minutes": 35.24,
+      "pts": 27.28,
+      "reb": 7.41,
+      "ast": 6.86
     },
     {
       "id": "4351852",
       "name": "Mitchell Robinson",
       "team": "BOS",
-      "games": 24,
-      "minutes": 19.5,
-      "pts": 5.5,
-      "reb": 6.46,
-      "ast": 0.79
+      "games": 25,
+      "minutes": 19.28,
+      "pts": 5.28,
+      "reb": 6.44,
+      "ast": 0.8
     },
     {
       "id": "3078576",
       "name": "Derrick White",
       "team": "BOS",
-      "games": 29,
-      "minutes": 30.83,
-      "pts": 13.83,
-      "reb": 3.48,
-      "ast": 5.1
+      "games": 30,
+      "minutes": 30.57,
+      "pts": 14.03,
+      "reb": 3.57,
+      "ast": 5.0
     },
     {
       "id": "4683689",
       "name": "Jordan Walsh",
       "team": "BOS",
-      "games": 29,
-      "minutes": 15.17,
-      "pts": 5.52,
-      "reb": 2.97,
-      "ast": 0.52
+      "games": 30,
+      "minutes": 15.3,
+      "pts": 5.67,
+      "reb": 3.1,
+      "ast": 0.53
     },
     {
       "id": "4065804",
       "name": "Sam Hauser",
       "team": "BOS",
-      "games": 31,
-      "minutes": 20.81,
-      "pts": 7.9,
-      "reb": 2.81,
-      "ast": 1.35
+      "games": 32,
+      "minutes": 20.62,
+      "pts": 7.75,
+      "reb": 2.75,
+      "ast": 1.31
     },
     {
       "id": "4277951",
       "name": "Luka Garza",
       "team": "BOS",
-      "games": 27,
-      "minutes": 13.41,
-      "pts": 5.78,
-      "reb": 2.67,
-      "ast": 1.3
+      "games": 28,
+      "minutes": 13.18,
+      "pts": 5.93,
+      "reb": 2.75,
+      "ast": 1.29
     },
     {
       "id": "4397424",
       "name": "Neemias Queta",
       "team": "BOS",
-      "games": 28,
-      "minutes": 23.5,
-      "pts": 10.82,
-      "reb": 7.54,
-      "ast": 2.21
+      "games": 29,
+      "minutes": 23.66,
+      "pts": 10.97,
+      "reb": 7.59,
+      "ast": 2.24
     },
     {
       "id": "4066354",
       "name": "Payton Pritchard",
       "team": "BOS",
-      "games": 28,
-      "minutes": 28.5,
-      "pts": 13.39,
-      "reb": 2.79,
-      "ast": 4.11
+      "games": 29,
+      "minutes": 28.45,
+      "pts": 13.59,
+      "reb": 2.76,
+      "ast": 4.17
     },
     {
       "id": "4593841",
       "name": "Baylor Scheierman",
       "team": "BOS",
-      "games": 30,
-      "minutes": 20.13,
-      "pts": 7.1,
-      "reb": 4.53,
-      "ast": 1.6
+      "games": 31,
+      "minutes": 20.0,
+      "pts": 7.29,
+      "reb": 4.52,
+      "ast": 1.58
     },
     {
       "id": "5175647",
       "name": "Hugo Gonzalez",
       "team": "BOS",
-      "games": 30,
-      "minutes": 14.37,
-      "pts": 4.1,
-      "reb": 2.83,
-      "ast": 0.73
+      "games": 31,
+      "minutes": 14.29,
+      "pts": 4.06,
+      "reb": 2.74,
+      "ast": 0.71
     },
     {
       "id": "3157465",
@@ -561,11 +561,11 @@
       "id": "1966",
       "name": "LeBron James",
       "team": "PHI",
-      "games": 23,
-      "minutes": 32.87,
-      "pts": 17.83,
-      "reb": 6.39,
-      "ast": 6.52
+      "games": 24,
+      "minutes": 32.83,
+      "pts": 18.08,
+      "reb": 6.62,
+      "ast": 6.5
     },
     {
       "id": "3059318",
@@ -581,121 +581,121 @@
       "id": "3917376",
       "name": "Jaylen Brown",
       "team": "PHI",
-      "games": 19,
-      "minutes": 32.63,
-      "pts": 20.68,
-      "reb": 5.63,
-      "ast": 3.42
+      "games": 20,
+      "minutes": 32.3,
+      "pts": 20.25,
+      "reb": 5.5,
+      "ast": 3.4
     },
     {
       "id": "4431678",
       "name": "Tyrese Maxey",
       "team": "PHI",
-      "games": 29,
-      "minutes": 34.97,
-      "pts": 24.03,
-      "reb": 3.31,
-      "ast": 5.07
+      "games": 30,
+      "minutes": 35.03,
+      "pts": 24.2,
+      "reb": 3.33,
+      "ast": 5.03
     },
     {
       "id": "5124612",
       "name": "VJ Edgecombe",
       "team": "PHI",
-      "games": 29,
-      "minutes": 34.21,
-      "pts": 13.03,
-      "reb": 5.59,
-      "ast": 4.52
+      "games": 30,
+      "minutes": 34.1,
+      "pts": 13.3,
+      "reb": 5.6,
+      "ast": 4.5
     },
     {
       "id": "4432446",
       "name": "Jabari Walker",
       "team": "PHI",
-      "games": 25,
-      "minutes": 14.44,
-      "pts": 5.64,
-      "reb": 4.0,
-      "ast": 0.76
+      "games": 26,
+      "minutes": 14.08,
+      "pts": 5.42,
+      "reb": 3.96,
+      "ast": 0.77
     },
     {
       "id": "5105637",
       "name": "Adem Bona",
       "team": "PHI",
-      "games": 22,
-      "minutes": 14.55,
-      "pts": 3.05,
-      "reb": 4.27,
-      "ast": 0.64
+      "games": 23,
+      "minutes": 14.65,
+      "pts": 3.09,
+      "reb": 4.17,
+      "ast": 0.65
     },
     {
       "id": "2581018",
       "name": "Kentavious Caldwell-Pope",
       "team": "PHI",
-      "games": 30,
-      "minutes": 23.77,
+      "games": 31,
+      "minutes": 23.55,
       "pts": 5.9,
-      "reb": 2.53,
-      "ast": 1.5
+      "reb": 2.55,
+      "ast": 1.45
     },
     {
       "id": "4351851",
       "name": "Anfernee Simons",
       "team": "PHI",
-      "games": 30,
-      "minutes": 21.67,
-      "pts": 9.4,
-      "reb": 1.53,
-      "ast": 1.1
+      "games": 31,
+      "minutes": 21.55,
+      "pts": 9.39,
+      "reb": 1.52,
+      "ast": 1.19
     },
     {
       "id": "3934719",
       "name": "OG Anunoby",
       "team": "NYK",
-      "games": 24,
-      "minutes": 33.46,
-      "pts": 16.08,
-      "reb": 5.54,
-      "ast": 2.21
+      "games": 25,
+      "minutes": 33.56,
+      "pts": 15.76,
+      "reb": 5.56,
+      "ast": 2.24
     },
     {
       "id": "3136195",
       "name": "Karl-Anthony Towns",
       "team": "NYK",
-      "games": 28,
-      "minutes": 33.04,
-      "pts": 21.36,
-      "reb": 13.46,
-      "ast": 4.07
+      "games": 29,
+      "minutes": 33.1,
+      "pts": 21.14,
+      "reb": 13.38,
+      "ast": 4.0
     },
     {
       "id": "3062679",
       "name": "Josh Hart",
       "team": "NYK",
-      "games": 25,
-      "minutes": 31.84,
-      "pts": 8.2,
-      "reb": 6.52,
-      "ast": 4.8
+      "games": 26,
+      "minutes": 31.88,
+      "pts": 8.54,
+      "reb": 6.65,
+      "ast": 4.73
     },
     {
       "id": "3147657",
       "name": "Mikal Bridges",
       "team": "NYK",
-      "games": 30,
-      "minutes": 30.23,
-      "pts": 11.77,
-      "reb": 3.67,
-      "ast": 2.93
+      "games": 31,
+      "minutes": 30.48,
+      "pts": 11.39,
+      "reb": 3.74,
+      "ast": 3.0
     },
     {
       "id": "3934672",
       "name": "Jalen Brunson",
       "team": "NYK",
-      "games": 29,
-      "minutes": 35.31,
-      "pts": 25.48,
-      "reb": 2.83,
-      "ast": 6.07
+      "games": 30,
+      "minutes": 35.4,
+      "pts": 25.7,
+      "reb": 2.97,
+      "ast": 6.03
     },
     {
       "id": "6585",
@@ -711,11 +711,11 @@
       "id": "2528426",
       "name": "Jordan Clarkson",
       "team": "NYK",
-      "games": 13,
-      "minutes": 9.62,
-      "pts": 4.92,
-      "reb": 1.54,
-      "ast": 0.38
+      "games": 14,
+      "minutes": 10.0,
+      "pts": 4.86,
+      "reb": 1.57,
+      "ast": 0.36
     },
     {
       "id": "3914044",
@@ -731,11 +731,11 @@
       "id": "4277869",
       "name": "Jose Alvarado",
       "team": "NYK",
-      "games": 22,
-      "minutes": 12.32,
-      "pts": 4.55,
-      "reb": 1.09,
-      "ast": 1.73
+      "games": 23,
+      "minutes": 12.83,
+      "pts": 4.74,
+      "reb": 1.17,
+      "ast": 1.7
     },
     {
       "id": "4431823",
@@ -751,11 +751,11 @@
       "id": "4222252",
       "name": "Isaiah Hartenstein",
       "team": "OKC",
-      "games": 28,
-      "minutes": 27.25,
-      "pts": 8.57,
-      "reb": 11.11,
-      "ast": 3.57
+      "games": 29,
+      "minutes": 27.41,
+      "pts": 8.55,
+      "reb": 11.03,
+      "ast": 3.52
     },
     {
       "id": "4433255",
@@ -771,11 +771,11 @@
       "id": "4278073",
       "name": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "games": 29,
-      "minutes": 34.45,
-      "pts": 30.48,
-      "reb": 4.14,
-      "ast": 5.1
+      "games": 30,
+      "minutes": 34.57,
+      "pts": 30.73,
+      "reb": 4.13,
+      "ast": 5.17
     },
     {
       "id": "4593803",
@@ -821,41 +821,41 @@
       "id": "5174983",
       "name": "Aday Mara",
       "team": "OKC",
-      "games": 25,
-      "minutes": 24.28,
-      "pts": 11.72,
-      "reb": 7.68,
-      "ast": 2.28
+      "games": 26,
+      "minutes": 24.31,
+      "pts": 11.77,
+      "reb": 7.77,
+      "ast": 2.19
     },
     {
       "id": "2991350",
       "name": "Alex Caruso",
       "team": "OKC",
-      "games": 20,
-      "minutes": 21.45,
-      "pts": 8.85,
-      "reb": 3.6,
-      "ast": 2.8
+      "games": 21,
+      "minutes": 21.86,
+      "pts": 8.76,
+      "reb": 3.52,
+      "ast": 2.9
     },
     {
       "id": "3133626",
       "name": "Kenrich Williams",
       "team": "OKC",
-      "games": 30,
-      "minutes": 23.27,
-      "pts": 8.9,
-      "reb": 4.1,
-      "ast": 1.63
+      "games": 31,
+      "minutes": 23.42,
+      "pts": 8.68,
+      "reb": 4.16,
+      "ast": 1.68
     },
     {
       "id": "4683778",
       "name": "Jared McCain",
       "team": "OKC",
-      "games": 30,
-      "minutes": 28.87,
-      "pts": 15.5,
-      "reb": 2.97,
-      "ast": 1.77
+      "games": 31,
+      "minutes": 29.03,
+      "pts": 16.0,
+      "reb": 3.03,
+      "ast": 1.74
     },
     {
       "id": "4900671",
@@ -871,21 +871,21 @@
       "id": "5241364",
       "name": "Bennett Stirtz",
       "team": "OKC",
-      "games": 30,
-      "minutes": 20.6,
-      "pts": 8.7,
-      "reb": 1.93,
-      "ast": 1.7
+      "games": 31,
+      "minutes": 20.52,
+      "pts": 8.48,
+      "reb": 1.9,
+      "ast": 1.71
     },
     {
       "id": "5104157",
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "games": 30,
-      "minutes": 32.03,
-      "pts": 31.57,
-      "reb": 12.7,
-      "ast": 2.9
+      "games": 31,
+      "minutes": 32.13,
+      "pts": 31.87,
+      "reb": 12.71,
+      "ast": 2.81
     },
     {
       "id": "4066259",
@@ -901,31 +901,31 @@
       "id": "4395630",
       "name": "Devin Vassell",
       "team": "SAS",
-      "games": 30,
-      "minutes": 31.57,
-      "pts": 12.03,
-      "reb": 3.77,
-      "ast": 2.97
+      "games": 31,
+      "minutes": 31.74,
+      "pts": 12.13,
+      "reb": 3.87,
+      "ast": 2.9
     },
     {
       "id": "4845367",
       "name": "Stephon Castle",
       "team": "SAS",
-      "games": 32,
-      "minutes": 31.66,
-      "pts": 17.75,
-      "reb": 5.12,
-      "ast": 6.84
+      "games": 33,
+      "minutes": 31.76,
+      "pts": 17.33,
+      "reb": 5.06,
+      "ast": 6.85
     },
     {
       "id": "5037871",
       "name": "Dylan Harper",
       "team": "SAS",
-      "games": 26,
-      "minutes": 30.65,
-      "pts": 19.04,
-      "reb": 4.96,
-      "ast": 4.58
+      "games": 27,
+      "minutes": 30.81,
+      "pts": 18.48,
+      "reb": 4.89,
+      "ast": 4.74
     },
     {
       "id": "6578",
@@ -951,11 +951,11 @@
       "id": "4592479",
       "name": "Julian Champagnie",
       "team": "SAS",
-      "games": 33,
-      "minutes": 28.67,
-      "pts": 10.48,
+      "games": 34,
+      "minutes": 28.85,
+      "pts": 10.38,
       "reb": 4.91,
-      "ast": 1.7
+      "ast": 1.71
     },
     {
       "id": "4713010",
@@ -971,11 +971,11 @@
       "id": "5061568",
       "name": "Carter Bryant",
       "team": "SAS",
-      "games": 32,
-      "minutes": 16.34,
-      "pts": 4.81,
-      "reb": 2.47,
-      "ast": 0.91
+      "games": 33,
+      "minutes": 16.33,
+      "pts": 4.82,
+      "reb": 2.52,
+      "ast": 0.88
     },
     {
       "id": "5105337",
@@ -991,11 +991,11 @@
       "id": "3064560",
       "name": "Luke Kornet",
       "team": "SAS",
-      "games": 29,
-      "minutes": 14.59,
-      "pts": 3.59,
-      "reb": 3.59,
-      "ast": 1.17
+      "games": 30,
+      "minutes": 14.53,
+      "pts": 3.6,
+      "reb": 3.57,
+      "ast": 1.13
     },
     {
       "id": "5105809",
@@ -1011,11 +1011,11 @@
       "id": "5107968",
       "name": "Ja'Kobi Gillespie",
       "team": "SAS",
-      "games": 12,
-      "minutes": 9.17,
-      "pts": 2.67,
-      "reb": 0.5,
-      "ast": 0.92
+      "games": 13,
+      "minutes": 9.31,
+      "pts": 2.85,
+      "reb": 0.46,
+      "ast": 0.85
     },
     {
       "id": "4431680",
@@ -1421,11 +1421,11 @@
       "id": "4431671",
       "name": "Jaden McDaniels",
       "team": "MIN",
-      "games": 30,
-      "minutes": 34.27,
-      "pts": 17.03,
-      "reb": 6.53,
-      "ast": 3.77
+      "games": 31,
+      "minutes": 34.32,
+      "pts": 17.19,
+      "reb": 6.48,
+      "ast": 3.74
     },
     {
       "id": "4433247",
@@ -1441,21 +1441,21 @@
       "id": "3032976",
       "name": "Rudy Gobert",
       "team": "MIN",
-      "games": 29,
-      "minutes": 30.79,
-      "pts": 9.45,
-      "reb": 10.45,
-      "ast": 2.21
+      "games": 30,
+      "minutes": 30.87,
+      "pts": 9.47,
+      "reb": 10.53,
+      "ast": 2.3
     },
     {
       "id": "4432816",
       "name": "LaMelo Ball",
       "team": "MIN",
-      "games": 24,
-      "minutes": 29.54,
-      "pts": 19.08,
-      "reb": 4.33,
-      "ast": 6.5
+      "games": 25,
+      "minutes": 29.76,
+      "pts": 19.16,
+      "reb": 4.4,
+      "ast": 6.4
     },
     {
       "id": "4594268",
@@ -1471,11 +1471,11 @@
       "id": "3136196",
       "name": "Trey Lyles",
       "team": "MIN",
-      "games": 31,
-      "minutes": 20.68,
-      "pts": 7.45,
-      "reb": 4.71,
-      "ast": 1.19
+      "games": 32,
+      "minutes": 20.88,
+      "pts": 7.5,
+      "reb": 4.75,
+      "ast": 1.25
     },
     {
       "id": "4895758",
@@ -1511,21 +1511,21 @@
       "id": "4397002",
       "name": "Ayo Dosunmu",
       "team": "MIN",
-      "games": 31,
-      "minutes": 33.16,
+      "games": 32,
+      "minutes": 33.22,
       "pts": 17.97,
-      "reb": 4.13,
-      "ast": 3.61
+      "reb": 4.22,
+      "ast": 3.62
     },
     {
       "id": "4432247",
       "name": "Jaylen Clark",
       "team": "MIN",
-      "games": 16,
-      "minutes": 13.88,
-      "pts": 4.25,
+      "games": 17,
+      "minutes": 14.0,
+      "pts": 4.18,
       "reb": 2.12,
-      "ast": 0.88
+      "ast": 0.94
     },
     {
       "id": "4432847",
@@ -1551,131 +1551,131 @@
       "id": "3032977",
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "games": 28,
-      "minutes": 31.96,
-      "pts": 27.43,
-      "reb": 12.61,
-      "ast": 5.25
+      "games": 29,
+      "minutes": 31.83,
+      "pts": 27.21,
+      "reb": 12.41,
+      "ast": 5.1
     },
     {
       "id": "3059319",
       "name": "Andrew Wiggins",
       "team": "MIA",
-      "games": 28,
-      "minutes": 23.54,
-      "pts": 8.29,
-      "reb": 2.61,
-      "ast": 1.46
+      "games": 29,
+      "minutes": 23.66,
+      "pts": 8.31,
+      "reb": 2.62,
+      "ast": 1.41
     },
     {
       "id": "4066261",
       "name": "Bam Adebayo",
       "team": "MIA",
-      "games": 30,
-      "minutes": 33.27,
-      "pts": 19.53,
-      "reb": 8.6,
-      "ast": 3.43
+      "games": 31,
+      "minutes": 32.9,
+      "pts": 19.23,
+      "reb": 8.55,
+      "ast": 3.39
     },
     {
       "id": "6475",
       "name": "Klay Thompson",
       "team": "MIA",
-      "games": 29,
-      "minutes": 24.83,
-      "pts": 14.24,
+      "games": 30,
+      "minutes": 24.63,
+      "pts": 13.83,
       "reb": 2.0,
-      "ast": 2.14
+      "ast": 2.13
     },
     {
       "id": "4278053",
       "name": "Davion Mitchell",
       "team": "MIA",
-      "games": 29,
-      "minutes": 35.14,
-      "pts": 15.31,
-      "reb": 2.55,
-      "ast": 8.9
+      "games": 30,
+      "minutes": 34.63,
+      "pts": 14.93,
+      "reb": 2.57,
+      "ast": 8.67
     },
     {
       "id": "3064482",
       "name": "Bobby Portis",
       "team": "MIA",
-      "games": 30,
-      "minutes": 18.3,
-      "pts": 7.13,
-      "reb": 5.43,
-      "ast": 1.1
+      "games": 31,
+      "minutes": 18.35,
+      "pts": 7.16,
+      "reb": 5.32,
+      "ast": 1.13
     },
     {
       "id": "3899664",
       "name": "Simone Fontecchio",
       "team": "MIA",
-      "games": 15,
-      "minutes": 8.87,
-      "pts": 3.73,
-      "reb": 1.6,
-      "ast": 0.53
+      "games": 16,
+      "minutes": 8.56,
+      "pts": 3.5,
+      "reb": 1.56,
+      "ast": 0.5
     },
     {
       "id": "4431772",
       "name": "Myron Gardner",
       "team": "MIA",
-      "games": 21,
-      "minutes": 10.95,
-      "pts": 3.19,
-      "reb": 2.14,
-      "ast": 0.71
+      "games": 22,
+      "minutes": 10.82,
+      "pts": 3.32,
+      "reb": 2.09,
+      "ast": 0.68
     },
     {
       "id": "4997528",
       "name": "Nikola Jovic",
       "team": "MIA",
-      "games": 21,
-      "minutes": 15.05,
-      "pts": 5.71,
-      "reb": 2.71,
-      "ast": 2.19
+      "games": 22,
+      "minutes": 15.18,
+      "pts": 5.68,
+      "reb": 2.59,
+      "ast": 2.18
     },
     {
       "id": "4278076",
       "name": "Nick Richards",
       "team": "MIA",
-      "games": 11,
-      "minutes": 3.0,
-      "pts": 1.73,
-      "reb": 0.82,
-      "ast": 0.18
+      "games": 12,
+      "minutes": 3.08,
+      "pts": 1.58,
+      "reb": 0.83,
+      "ast": 0.17
     },
     {
       "id": "2528210",
       "name": "Tim Hardaway Jr.",
       "team": "MIA",
-      "games": 16,
-      "minutes": 14.06,
-      "pts": 5.25,
-      "reb": 1.56,
-      "ast": 0.75
+      "games": 17,
+      "minutes": 13.82,
+      "pts": 5.29,
+      "reb": 1.47,
+      "ast": 0.71
     },
     {
       "id": "4601025",
       "name": "Pelle Larsson",
       "team": "MIA",
-      "games": 26,
-      "minutes": 27.96,
-      "pts": 11.15,
-      "reb": 3.23,
-      "ast": 3.08
+      "games": 27,
+      "minutes": 27.59,
+      "pts": 10.89,
+      "reb": 3.15,
+      "ast": 2.96
     },
     {
       "id": "5107157",
       "name": "Ryan Conwell",
       "team": "MIA",
-      "games": 28,
-      "minutes": 19.75,
-      "pts": 8.29,
-      "reb": 1.75,
-      "ast": 1.46
+      "games": 29,
+      "minutes": 19.69,
+      "pts": 8.1,
+      "reb": 1.76,
+      "ast": 1.55
     },
     {
       "id": "4433249",
@@ -2801,41 +2801,41 @@
       "id": "6589",
       "name": "Draymond Green",
       "team": "GSW",
-      "games": 22,
-      "minutes": 26.23,
-      "pts": 4.14,
-      "reb": 4.64,
-      "ast": 6.05
+      "games": 23,
+      "minutes": 25.96,
+      "pts": 4.09,
+      "reb": 4.52,
+      "ast": 5.87
     },
     {
       "id": "4997536",
       "name": "Gui Santos",
       "team": "GSW",
-      "games": 27,
-      "minutes": 20.81,
-      "pts": 8.37,
-      "reb": 3.59,
-      "ast": 2.11
+      "games": 28,
+      "minutes": 21.14,
+      "pts": 8.68,
+      "reb": 3.68,
+      "ast": 2.14
     },
     {
       "id": "5175737",
       "name": "Yaxel Lendeborg",
       "team": "GSW",
-      "games": 30,
-      "minutes": 31.97,
-      "pts": 18.3,
-      "reb": 7.2,
-      "ast": 4.23
+      "games": 31,
+      "minutes": 32.1,
+      "pts": 18.19,
+      "reb": 7.19,
+      "ast": 4.35
     },
     {
       "id": "3975",
       "name": "Stephen Curry",
       "team": "GSW",
-      "games": 17,
-      "minutes": 28.35,
-      "pts": 29.06,
-      "reb": 3.94,
-      "ast": 4.06
+      "games": 18,
+      "minutes": 28.44,
+      "pts": 28.72,
+      "reb": 3.89,
+      "ast": 3.94
     },
     {
       "id": "4066436",
@@ -2851,11 +2851,11 @@
       "id": "2990969",
       "name": "Georges Niang",
       "team": "GSW",
-      "games": 30,
-      "minutes": 17.87,
-      "pts": 6.27,
-      "reb": 2.53,
-      "ast": 1.47
+      "games": 31,
+      "minutes": 17.68,
+      "pts": 6.29,
+      "reb": 2.45,
+      "ast": 1.48
     },
     {
       "id": "4703396",
@@ -2881,31 +2881,31 @@
       "id": "3213",
       "name": "Al Horford",
       "team": "GSW",
-      "games": 26,
-      "minutes": 16.38,
-      "pts": 4.04,
-      "reb": 3.62,
+      "games": 27,
+      "minutes": 16.67,
+      "pts": 4.33,
+      "reb": 3.74,
       "ast": 1.85
     },
     {
       "id": "3134903",
       "name": "Gary Payton II",
       "team": "GSW",
-      "games": 27,
-      "minutes": 14.52,
-      "pts": 5.22,
-      "reb": 2.48,
+      "games": 28,
+      "minutes": 14.5,
+      "pts": 5.18,
+      "reb": 2.57,
       "ast": 1.04
     },
     {
       "id": "4397040",
       "name": "Brandon Williams",
       "team": "GSW",
-      "games": 23,
-      "minutes": 15.96,
-      "pts": 10.96,
-      "reb": 1.96,
-      "ast": 2.09
+      "games": 24,
+      "minutes": 16.12,
+      "pts": 10.88,
+      "reb": 2.04,
+      "ast": 2.12
     },
     {
       "id": "4433149",
@@ -2921,41 +2921,41 @@
       "id": "4897262",
       "name": "Will Richard",
       "team": "GSW",
-      "games": 27,
-      "minutes": 18.04,
-      "pts": 6.0,
-      "reb": 2.3,
-      "ast": 1.04
+      "games": 28,
+      "minutes": 17.89,
+      "pts": 5.79,
+      "reb": 2.29,
+      "ast": 1.07
     },
     {
       "id": "4433137",
       "name": "Ziaire Williams",
       "team": "LAL",
-      "games": 27,
-      "minutes": 22.11,
-      "pts": 8.74,
-      "reb": 2.67,
-      "ast": 1.41
+      "games": 28,
+      "minutes": 22.0,
+      "pts": 8.57,
+      "reb": 2.64,
+      "ast": 1.36
     },
     {
       "id": "4433136",
       "name": "Walker Kessler",
       "team": "LAL",
-      "games": 29,
-      "minutes": 31.83,
-      "pts": 12.45,
-      "reb": 11.17,
-      "ast": 2.0
+      "games": 30,
+      "minutes": 31.7,
+      "pts": 12.27,
+      "reb": 11.3,
+      "ast": 1.97
     },
     {
       "id": "3907498",
       "name": "Matisse Thybulle",
       "team": "LAL",
-      "games": 29,
-      "minutes": 23.21,
-      "pts": 6.38,
-      "reb": 2.45,
-      "ast": 1.03
+      "games": 30,
+      "minutes": 23.33,
+      "pts": 6.6,
+      "reb": 2.43,
+      "ast": 1.0
     },
     {
       "id": "3945274",
@@ -2971,11 +2971,11 @@
       "id": "4066457",
       "name": "Austin Reaves",
       "team": "LAL",
-      "games": 24,
-      "minutes": 35.88,
+      "games": 25,
+      "minutes": 35.8,
       "pts": 25.12,
-      "reb": 4.0,
-      "ast": 5.17
+      "reb": 4.12,
+      "ast": 5.2
     },
     {
       "id": "3155535",
@@ -2991,40 +2991,40 @@
       "id": "4278580",
       "name": "Sandro Mamukelashvili",
       "team": "LAL",
-      "games": 30,
-      "minutes": 20.17,
-      "pts": 8.0,
-      "reb": 3.97,
-      "ast": 1.4
+      "games": 31,
+      "minutes": 19.94,
+      "pts": 7.97,
+      "reb": 3.87,
+      "ast": 1.35
     },
     {
       "id": "4592691",
       "name": "Jake LaRavia",
       "team": "LAL",
-      "games": 29,
-      "minutes": 26.48,
-      "pts": 6.93,
-      "reb": 4.31,
-      "ast": 1.93
+      "games": 30,
+      "minutes": 26.53,
+      "pts": 6.87,
+      "reb": 4.33,
+      "ast": 1.9
     },
     {
       "id": "4397014",
       "name": "Quentin Grimes",
       "team": "LAL",
-      "games": 28,
-      "minutes": 29.0,
-      "pts": 12.39,
-      "reb": 3.07,
-      "ast": 2.96
+      "games": 29,
+      "minutes": 29.1,
+      "pts": 12.59,
+      "reb": 3.03,
+      "ast": 3.03
     },
     {
       "id": "4683774",
       "name": "Bronny James",
       "team": "LAL",
-      "games": 8,
-      "minutes": 3.38,
-      "pts": 1.0,
-      "reb": 0.0,
+      "games": 9,
+      "minutes": 3.67,
+      "pts": 1.67,
+      "reb": 0.11,
       "ast": 0.0
     },
     {
@@ -3041,11 +3041,11 @@
       "id": "4868423",
       "name": "Jaden Hardy",
       "team": "LAL",
-      "games": 9,
-      "minutes": 3.56,
-      "pts": 1.89,
-      "reb": 0.44,
-      "ast": 0.67
+      "games": 10,
+      "minutes": 3.8,
+      "pts": 1.7,
+      "reb": 0.4,
+      "ast": 0.7
     },
     {
       "id": "3155526",
@@ -3411,11 +3411,11 @@
       "id": "4702384",
       "name": "Nique Clifford",
       "team": "OKC",
-      "games": 27,
-      "minutes": 12.85,
-      "pts": 3.85,
-      "reb": 2.07,
-      "ast": 0.63
+      "games": 28,
+      "minutes": 12.64,
+      "pts": 3.71,
+      "reb": 2.04,
+      "ast": 0.64
     },
     {
       "id": "5106058",
@@ -3431,11 +3431,11 @@
       "id": "3936099",
       "name": "Derrick Jones Jr.",
       "team": "DEN",
-      "games": 27,
-      "minutes": 27.04,
-      "pts": 10.85,
-      "reb": 4.59,
-      "ast": 1.07
+      "games": 28,
+      "minutes": 27.25,
+      "pts": 10.82,
+      "reb": 4.71,
+      "ast": 1.04
     },
     {
       "id": "4066648",
@@ -3461,11 +3461,11 @@
       "id": "2991139",
       "name": "Kris Dunn",
       "team": "DEN",
-      "games": 28,
-      "minutes": 23.29,
-      "pts": 6.18,
-      "reb": 3.64,
-      "ast": 3.79
+      "games": 29,
+      "minutes": 23.38,
+      "pts": 5.97,
+      "reb": 3.55,
+      "ast": 3.76
     },
     {
       "id": "4396907",
@@ -3671,41 +3671,41 @@
       "id": "3138196",
       "name": "Cameron Johnson",
       "team": "DEN",
-      "games": 25,
-      "minutes": 27.52,
-      "pts": 12.08,
-      "reb": 3.44,
-      "ast": 2.36
+      "games": 26,
+      "minutes": 27.69,
+      "pts": 12.19,
+      "reb": 3.5,
+      "ast": 2.35
     },
     {
       "id": "3112335",
       "name": "Nikola Jokic",
       "team": "DEN",
-      "games": 28,
+      "games": 29,
       "minutes": 35.93,
-      "pts": 23.29,
-      "reb": 9.96,
-      "ast": 8.89
+      "pts": 23.24,
+      "reb": 10.1,
+      "ast": 9.07
     },
     {
       "id": "3936299",
       "name": "Jamal Murray",
       "team": "DEN",
-      "games": 27,
-      "minutes": 35.67,
-      "pts": 26.11,
-      "reb": 4.52,
-      "ast": 5.56
+      "games": 28,
+      "minutes": 35.71,
+      "pts": 26.14,
+      "reb": 4.46,
+      "ast": 5.61
     },
     {
       "id": "4431767",
       "name": "Christian Braun",
       "team": "DEN",
-      "games": 27,
-      "minutes": 31.93,
-      "pts": 12.3,
-      "reb": 4.37,
-      "ast": 2.56
+      "games": 28,
+      "minutes": 31.86,
+      "pts": 12.32,
+      "reb": 4.32,
+      "ast": 2.46
     },
     {
       "id": "4065813",
@@ -3721,11 +3721,11 @@
       "id": "4277848",
       "name": "Marvin Bagley III",
       "team": "DEN",
-      "games": 28,
-      "minutes": 12.93,
-      "pts": 6.18,
-      "reb": 3.54,
-      "ast": 0.5
+      "games": 29,
+      "minutes": 12.9,
+      "pts": 6.17,
+      "reb": 3.52,
+      "ast": 0.52
     },
     {
       "id": "4433607",
@@ -3741,11 +3741,11 @@
       "id": "4565698",
       "name": "Bryce Hopkins",
       "team": "DEN",
-      "games": 9,
-      "minutes": 13.44,
-      "pts": 4.44,
-      "reb": 2.0,
-      "ast": 0.33
+      "games": 10,
+      "minutes": 13.0,
+      "pts": 4.4,
+      "reb": 2.3,
+      "ast": 0.3
     },
     {
       "id": "4698719",
@@ -3791,11 +3791,11 @@
       "id": "4432808",
       "name": "James Wiseman",
       "team": "NYK",
-      "games": 19,
-      "minutes": 10.11,
-      "pts": 3.42,
-      "reb": 3.79,
-      "ast": 0.32
+      "games": 20,
+      "minutes": 10.1,
+      "pts": 3.35,
+      "reb": 3.7,
+      "ast": 0.3
     },
     {
       "id": "2578185",
@@ -4021,11 +4021,11 @@
       "id": "4066993",
       "name": "Dru Smith",
       "team": "MIA",
-      "games": 14,
-      "minutes": 10.64,
-      "pts": 2.0,
-      "reb": 1.14,
-      "ast": 1.79
+      "games": 15,
+      "minutes": 11.53,
+      "pts": 2.33,
+      "reb": 1.33,
+      "ast": 1.93
     },
     {
       "id": "2991235",
@@ -4071,21 +4071,21 @@
       "id": "4709138",
       "name": "Brandin Podziemski",
       "team": "GSW",
-      "games": 28,
-      "minutes": 33.29,
-      "pts": 17.29,
+      "games": 29,
+      "minutes": 33.31,
+      "pts": 17.24,
       "reb": 4.86,
-      "ast": 4.0
+      "ast": 3.97
     },
     {
       "id": "4277811",
       "name": "Collin Sexton",
       "team": "LAL",
-      "games": 29,
-      "minutes": 17.24,
-      "pts": 10.07,
-      "reb": 1.79,
-      "ast": 2.21
+      "games": 30,
+      "minutes": 17.33,
+      "pts": 10.2,
+      "reb": 1.87,
+      "ast": 2.3
     },
     {
       "id": "4066262",
@@ -4121,21 +4121,21 @@
       "id": "3912848",
       "name": "Dean Wade",
       "team": "PHI",
-      "games": 18,
-      "minutes": 26.0,
-      "pts": 4.72,
-      "reb": 4.28,
-      "ast": 1.78
+      "games": 19,
+      "minutes": 25.79,
+      "pts": 4.74,
+      "reb": 4.26,
+      "ast": 1.84
     },
     {
       "id": "4711297",
       "name": "Justin Edwards",
       "team": "PHI",
-      "games": 15,
-      "minutes": 7.6,
-      "pts": 3.0,
-      "reb": 1.07,
-      "ast": 0.2
+      "games": 16,
+      "minutes": 7.38,
+      "pts": 2.81,
+      "reb": 1.06,
+      "ast": 0.19
     },
     {
       "id": "4433144",
@@ -4151,10 +4151,10 @@
       "id": "4873090",
       "name": "Labaron Philon Jr.",
       "team": "PHI",
-      "games": 20,
-      "minutes": 8.15,
-      "pts": 3.5,
-      "reb": 0.8,
+      "games": 21,
+      "minutes": 7.95,
+      "pts": 3.33,
+      "reb": 0.76,
       "ast": 0.95
     },
     {
@@ -4201,11 +4201,11 @@
       "id": "4397886",
       "name": "Charles Bassey",
       "team": "GSW",
-      "games": 28,
-      "minutes": 18.57,
-      "pts": 9.68,
-      "reb": 6.89,
-      "ast": 1.18
+      "games": 29,
+      "minutes": 18.1,
+      "pts": 9.41,
+      "reb": 6.72,
+      "ast": 1.14
     },
     {
       "id": "3913174",
@@ -4281,21 +4281,21 @@
       "id": "4433225",
       "name": "Tyler Kolek",
       "team": "NYK",
-      "games": 25,
-      "minutes": 12.72,
-      "pts": 4.08,
-      "reb": 1.68,
-      "ast": 3.52
+      "games": 26,
+      "minutes": 12.31,
+      "pts": 3.92,
+      "reb": 1.65,
+      "ast": 3.42
     },
     {
       "id": "4592979",
       "name": "Zyon Pullin",
       "team": "MIN",
-      "games": 16,
-      "minutes": 11.06,
-      "pts": 5.06,
-      "reb": 1.38,
-      "ast": 1.69
+      "games": 17,
+      "minutes": 11.82,
+      "pts": 5.29,
+      "reb": 1.35,
+      "ast": 1.65
     },
     {
       "id": "5258459",
@@ -4351,31 +4351,31 @@
       "id": "5142621",
       "name": "Chris Cenac Jr.",
       "team": "BOS",
-      "games": 10,
-      "minutes": 8.0,
-      "pts": 2.6,
-      "reb": 2.6,
-      "ast": 0.4
+      "games": 11,
+      "minutes": 7.73,
+      "pts": 2.55,
+      "reb": 2.55,
+      "ast": 0.36
     },
     {
       "id": "3195",
       "name": "Mike Conley",
       "team": "BOS",
-      "games": 12,
-      "minutes": 11.83,
-      "pts": 5.75,
-      "reb": 1.42,
-      "ast": 2.67
+      "games": 13,
+      "minutes": 11.46,
+      "pts": 5.31,
+      "reb": 1.38,
+      "ast": 2.62
     },
     {
       "id": "4397251",
       "name": "Ron Harper Jr.",
       "team": "BOS",
-      "games": 18,
-      "minutes": 9.22,
-      "pts": 3.22,
-      "reb": 0.67,
-      "ast": 0.39
+      "games": 19,
+      "minutes": 9.11,
+      "pts": 3.05,
+      "reb": 0.68,
+      "ast": 0.42
     },
     {
       "id": "5105800",
@@ -4461,11 +4461,11 @@
       "id": "5211983",
       "name": "Pacome Dadiet",
       "team": "NYK",
-      "games": 15,
-      "minutes": 9.67,
-      "pts": 3.67,
-      "reb": 0.8,
-      "ast": 0.67
+      "games": 16,
+      "minutes": 9.69,
+      "pts": 3.69,
+      "reb": 0.81,
+      "ast": 0.62
     },
     {
       "id": "5289900",
@@ -4561,11 +4561,11 @@
       "id": "4432185",
       "name": "Micah Peavy",
       "team": "OKC",
-      "games": 19,
-      "minutes": 16.21,
-      "pts": 3.0,
-      "reb": 3.47,
-      "ast": 0.47
+      "games": 20,
+      "minutes": 16.2,
+      "pts": 3.2,
+      "reb": 3.4,
+      "ast": 0.5
     },
     {
       "id": "3138160",
@@ -4581,11 +4581,11 @@
       "id": "4278077",
       "name": "Jarred Vanderbilt",
       "team": "LAL",
-      "games": 22,
-      "minutes": 10.59,
-      "pts": 1.41,
-      "reb": 3.55,
-      "ast": 0.91
+      "games": 23,
+      "minutes": 10.74,
+      "pts": 1.43,
+      "reb": 3.65,
+      "ast": 0.87
     },
     {
       "id": "4431675",
@@ -4751,11 +4751,11 @@
       "id": "5113969",
       "name": "Cameron Carr",
       "team": "LAL",
-      "games": 10,
-      "minutes": 6.7,
-      "pts": 3.5,
+      "games": 11,
+      "minutes": 6.55,
+      "pts": 3.36,
       "reb": 1.0,
-      "ast": 0.2
+      "ast": 0.27
     },
     {
       "id": "4395651",
@@ -4791,11 +4791,11 @@
       "id": "5106283",
       "name": "Dillon Mitchell",
       "team": "BOS",
-      "games": 2,
-      "minutes": 4.0,
-      "pts": 1.0,
-      "reb": 0.0,
-      "ast": 0.5
+      "games": 3,
+      "minutes": 5.0,
+      "pts": 0.67,
+      "reb": 1.0,
+      "ast": 0.33
     },
     {
       "id": "4065778",
@@ -4861,11 +4861,11 @@
       "id": "3904625",
       "name": "Tacko Fall",
       "team": "PHI",
-      "games": 11,
-      "minutes": 6.64,
-      "pts": 2.0,
-      "reb": 1.73,
-      "ast": 0.09
+      "games": 12,
+      "minutes": 6.42,
+      "pts": 2.33,
+      "reb": 1.83,
+      "ast": 0.08
     },
     {
       "id": "4702134",
@@ -4901,11 +4901,11 @@
       "id": "5060631",
       "name": "Adou Thiero",
       "team": "LAL",
-      "games": 13,
-      "minutes": 9.31,
-      "pts": 2.54,
-      "reb": 1.77,
-      "ast": 0.69
+      "games": 14,
+      "minutes": 9.29,
+      "pts": 2.36,
+      "reb": 1.71,
+      "ast": 0.64
     },
     {
       "id": "4592427",
@@ -5001,11 +5001,11 @@
       "id": "5159925",
       "name": "Nikola Topic",
       "team": "OKC",
-      "games": 10,
-      "minutes": 12.8,
-      "pts": 4.3,
-      "reb": 1.8,
-      "ast": 1.6
+      "games": 11,
+      "minutes": 12.73,
+      "pts": 4.45,
+      "reb": 1.82,
+      "ast": 1.82
     },
     {
       "id": "4431786",
@@ -5071,11 +5071,11 @@
       "id": "4870562",
       "name": "Dominick Barlow",
       "team": "PHI",
-      "games": 12,
-      "minutes": 17.67,
-      "pts": 8.08,
-      "reb": 4.33,
-      "ast": 0.5
+      "games": 13,
+      "minutes": 18.08,
+      "pts": 8.23,
+      "reb": 4.31,
+      "ast": 0.46
     },
     {
       "id": "4702670",
@@ -5091,11 +5091,11 @@
       "id": "4433569",
       "name": "Johni Broome",
       "team": "MIN",
-      "games": 7,
-      "minutes": 5.86,
-      "pts": 1.29,
-      "reb": 2.0,
-      "ast": 0.0
+      "games": 8,
+      "minutes": 6.38,
+      "pts": 1.38,
+      "reb": 2.25,
+      "ast": 0.25
     },
     {
       "id": "3913176",
@@ -5161,10 +5161,10 @@
       "id": "4432181",
       "name": "Julian Strawther",
       "team": "DEN",
-      "games": 12,
-      "minutes": 17.92,
-      "pts": 10.5,
-      "reb": 3.17,
+      "games": 13,
+      "minutes": 18.46,
+      "pts": 11.15,
+      "reb": 3.15,
       "ast": 2.0
     },
     {
@@ -5281,11 +5281,11 @@
       "id": "6440",
       "name": "Tobias Harris",
       "team": "SAS",
-      "games": 5,
-      "minutes": 21.8,
-      "pts": 9.6,
-      "reb": 6.6,
-      "ast": 2.0
+      "games": 6,
+      "minutes": 21.83,
+      "pts": 9.33,
+      "reb": 6.83,
+      "ast": 1.83
     },
     {
       "id": "5106708",
@@ -5376,6 +5376,16 @@
       "pts": 3.0,
       "reb": 2.0,
       "ast": 1.0
+    },
+    {
+      "id": "3934673",
+      "name": "Donte DiVincenzo",
+      "team": "MIN",
+      "games": 1,
+      "minutes": 24.0,
+      "pts": 13.0,
+      "reb": 0.0,
+      "ast": 3.0
     }
   ],
   "warnings": {
